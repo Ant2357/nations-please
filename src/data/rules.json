@@ -1,0 +1,32 @@
+[
+  {
+    "day":1,"title":"旅券の基本確認","scenarioYear":1900,"scenarioLabel":"1900年","intro":"基本通達。書類の有効期限を確認すること。","checks":[{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"}]
+  },
+  {
+    "day":2,"title":"第一次世界大戦 — 協商・連合国側","scenarioYear":1916,"scenarioLabel":"1916年","intro":"1916年時点で協商・連合国側に属する勢力の旅人のみ入国を許可する。戦前の三国協商と戦時中に加わった国は区別する。","checks":[{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"},{"kind":"faction","value":"ww1_entente","allow":true,"label":"第一次世界大戦の協商・連合国側","yes":"1916年時点で協商・連合国側に属しています。","no":"1916年時点で協商・連合国側には属していません。"}]
+  },
+  {
+    "day":3,"title":"第二次世界大戦 — 枢軸国の入国禁止","scenarioYear":1942,"scenarioLabel":"1942年","intro":"1942年の戦時通達。枢軸国に属する勢力の出身者は入国を拒否する。","checks":[{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"},{"kind":"faction","value":"ww2_axis","allow":false,"label":"第二次世界大戦の枢軸国","yes":"1942年時点で枢軸国には属していません。","no":"1942年時点で枢軸国に属しています。"}]
+  },
+  {
+    "day":4,"title":"冷戦 — ワルシャワ条約機構圏","scenarioYear":1960,"scenarioLabel":"1960年","intro":"1960年時点でワルシャワ条約機構に加盟している勢力の旅人のみ許可する。条約機構は1955年に成立した。","checks":[{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"},{"kind":"faction","value":"warsaw_pact","allow":true,"label":"ワルシャワ条約機構加盟国","yes":"1960年時点でワルシャワ条約機構に加盟しています。","no":"1960年時点でワルシャワ条約機構に加盟していません。"}]
+  },
+  {
+    "day":5,"title":"大航海時代 — イベリア海洋勢力","scenarioYear":1550,"scenarioLabel":"1550年","intro":"1550年の大航海時代通達。海外進出を主導したスペイン・ポルトガルの旅人のみ許可する。","checks":[{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"},{"kind":"faction","value":"iberian_maritime","allow":true,"label":"大航海時代のイベリア海洋勢力","yes":"出身勢力はスペインまたはポルトガルの海外進出勢力です。","no":"出身勢力は本通達の対象ではありません。"}]
+  },
+  {
+    "day":6,"title":"第一次世界大戦 — 中央同盟国","scenarioYear":1916,"scenarioLabel":"1916年","intro":"1916年時点の中央同盟国側の出身者のみ許可する。戦前の三国同盟と、戦時の中央同盟国を混同しないこと。","checks":[{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"},{"kind":"faction","value":"ww1_central","allow":true,"label":"第一次世界大戦の中央同盟国","yes":"1916年時点で中央同盟国側です。","no":"1916年時点で中央同盟国側ではありません。"}]
+  },
+  {
+    "day":7,"title":"海洋・植民地帝国の通行許可","scenarioYear":1750,"scenarioLabel":"1750年","intro":"1750年時点で海軍・海運力または植民地帝国としての属性を持つ勢力のみ許可する。","checks":[{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"},{"kind":"traitAny","values":["navalPower","colonialEmpire"],"allow":true,"label":"海軍力・植民地帝国の属性","yes":"1750年時点で海軍力または植民地帝国の属性があります。","no":"1750年時点で指定された属性がありません。"}]
+  },
+  {
+    "day":8,"title":"古代世界の通行証","scenarioYear":100,"scenarioLabel":"西暦100年","intro":"西暦100年の古代世界通達。古代地中海世界に分類される勢力のみ許可する。","checks":[{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"},{"kind":"faction","value":"ancient_med","allow":true,"label":"古代地中海世界","yes":"古代地中海世界の勢力です。","no":"古代地中海世界の対象勢力ではありません。"}]
+  },
+  {
+    "day":9,"title":"複合通達 — 西側陣営かつ海軍力","scenarioYear":1960,"scenarioLabel":"1960年","intro":"1960年時点で冷戦期の西側陣営に属し、海軍・海運力の属性を持つ者のみ許可する。","checks":[{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"},{"kind":"faction","value":"western_bloc","allow":true,"label":"冷戦期の西側陣営（NATO加盟国を中心とする）","yes":"1960年時点で西側陣営に属しています。","no":"1960年時点で西側陣営ではありません。"},{"kind":"traitAny","values":["navalPower"],"allow":true,"label":"海軍・海運力","yes":"1960年時点で海軍・海運力の属性があります。","no":"1960年時点で海軍・海運力の属性がありません。"}]
+  },
+  {
+    "day":10,"title":"複合通達 — 枢軸国以外の海洋勢力","scenarioYear":1942,"scenarioLabel":"1942年","intro":"1942年時点で枢軸国ではなく、海軍・海運力または植民地帝国の属性を持つ者を許可する。","checks":[{"kind":"faction","value":"ww2_axis","allow":false,"label":"第二次世界大戦の枢軸国","yes":"1942年時点で枢軸国ではありません。","no":"1942年時点で枢軸国に属するため入国禁止です。"},{"kind":"traitAny","values":["navalPower","colonialEmpire"],"allow":true,"label":"海軍・海運力または植民地帝国","yes":"1942年時点で指定された属性があります。","no":"1942年時点で指定された属性がありません。"},{"kind":"valid","yes":"旅券の有効期限内です。","no":"旅券の有効期限が切れています。"}]
+  }
+]

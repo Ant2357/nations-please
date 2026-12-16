@@ -1,0 +1,1463 @@
+[
+  {
+    "id": "rome_empire",
+    "name": "ローマ帝国（統一帝国期）",
+    "region": "ヨーロッパ・地中海",
+    "period": "前27年〜395年（西方の帝国は476年まで存続）",
+    "startYear": -27,
+    "endYear": 395,
+    "office": "ローマ",
+    "icon": "🏛",
+    "factions": [
+      {
+        "id": "ancient_med",
+        "startYear": -27,
+        "endYear": 395
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "地中海海軍力",
+        "startYear": -27,
+        "endYear": 395
+      }
+    ]
+  },
+  {
+    "id": "byzantine_empire",
+    "name": "東ローマ帝国（ビザンツ帝国）",
+    "region": "ヨーロッパ・西アジア",
+    "period": "395〜1453年（東西分担・分裂の過程を含む）",
+    "startYear": 395,
+    "endYear": 1453,
+    "office": "コンスタンティノープル",
+    "icon": "☼",
+    "factions": [
+      {
+        "id": "ancient_med",
+        "startYear": 395,
+        "endYear": 650
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "地中海海軍力",
+        "startYear": 395,
+        "endYear": 1204
+      }
+    ]
+  },
+  {
+    "id": "holy_roman_empire",
+    "name": "神聖ローマ帝国",
+    "region": "中央ヨーロッパ",
+    "period": "962〜1806年",
+    "startYear": 962,
+    "endYear": 1806,
+    "office": "ウィーン（時期により異なる）",
+    "icon": "♜",
+    "factions": [],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "中欧の大陸勢力",
+        "startYear": 962,
+        "endYear": 1806
+      }
+    ]
+  },
+  {
+    "id": "france_kingdom",
+    "name": "フランス王国",
+    "region": "西ヨーロッパ",
+    "period": "987〜1792年（王政復古期は別政体）",
+    "startYear": 987,
+    "endYear": 1792,
+    "office": "パリ",
+    "icon": "⚜",
+    "factions": [],
+    "traits": [
+      {
+        "id": "colonialEmpire",
+        "label": "植民地帝国",
+        "startYear": 1534,
+        "endYear": 1763
+      },
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1600,
+        "endYear": 1792
+      }
+    ]
+  },
+  {
+    "id": "france_first_empire",
+    "name": "フランス第一帝政",
+    "region": "西ヨーロッパ",
+    "period": "1804〜1814年／1815年（百日天下）",
+    "startYear": 1804,
+    "endYear": 1815,
+    "office": "パリ",
+    "icon": "鷲",
+    "factions": [],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "大陸覇権",
+        "startYear": 1804,
+        "endYear": 1815
+      }
+    ]
+  },
+  {
+    "id": "france_third_republic",
+    "name": "フランス第三共和政",
+    "region": "西ヨーロッパ",
+    "period": "1870〜1940年",
+    "startYear": 1870,
+    "endYear": 1940,
+    "office": "パリ",
+    "icon": "RF",
+    "factions": [
+      {
+        "id": "ww1_triple_entente",
+        "startYear": 1907,
+        "endYear": 1914
+      },
+      {
+        "id": "ww1_entente",
+        "startYear": 1914,
+        "endYear": 1918
+      },
+      {
+        "id": "ww2_allies",
+        "startYear": 1939,
+        "endYear": 1940
+      }
+    ],
+    "traits": [
+      {
+        "id": "colonialEmpire",
+        "label": "植民地帝国",
+        "startYear": 1870,
+        "endYear": 1940
+      },
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1870,
+        "endYear": 1940
+      }
+    ]
+  },
+  {
+    "id": "france_fifth_republic",
+    "name": "フランス第五共和政",
+    "region": "西ヨーロッパ",
+    "period": "1958年〜",
+    "startYear": 1958,
+    "endYear": 2026,
+    "office": "パリ",
+    "icon": "RF",
+    "factions": [
+      {
+        "id": "western_bloc",
+        "startYear": 1958,
+        "endYear": 1991
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1958,
+        "endYear": 2026
+      }
+    ]
+  },
+  {
+    "id": "great_britain",
+    "name": "イギリス（大英帝国期）",
+    "region": "ヨーロッパ・世界各地",
+    "period": "グレートブリテン王国1707年成立。帝国期は20世紀に段階的に終焉",
+    "startYear": 1707,
+    "endYear": 2026,
+    "office": "ロンドン",
+    "icon": "♛",
+    "factions": [
+      {
+        "id": "ww1_triple_entente",
+        "startYear": 1907,
+        "endYear": 1914
+      },
+      {
+        "id": "ww1_entente",
+        "startYear": 1914,
+        "endYear": 1918
+      },
+      {
+        "id": "ww2_allies",
+        "startYear": 1939,
+        "endYear": 1945
+      },
+      {
+        "id": "western_bloc",
+        "startYear": 1949,
+        "endYear": 1991
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "海軍・海運大国",
+        "startYear": 1707,
+        "endYear": 2026
+      },
+      {
+        "id": "colonialEmpire",
+        "label": "植民地帝国",
+        "startYear": 1707,
+        "endYear": 1997
+      }
+    ]
+  },
+  {
+    "id": "prussia",
+    "name": "プロイセン王国",
+    "region": "中央・北ヨーロッパ",
+    "period": "1701〜1918年（1871年以降はドイツ帝国を構成する王国）",
+    "startYear": 1701,
+    "endYear": 1918,
+    "office": "ベルリン",
+    "icon": "鷲",
+    "factions": [],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "大陸軍事国家",
+        "startYear": 1701,
+        "endYear": 1918
+      }
+    ]
+  },
+  {
+    "id": "german_empire",
+    "name": "ドイツ帝国",
+    "region": "中央ヨーロッパ",
+    "period": "1871〜1918年",
+    "startYear": 1871,
+    "endYear": 1918,
+    "office": "ベルリン",
+    "icon": "帝",
+    "factions": [
+      {
+        "id": "ww1_central",
+        "startYear": 1914,
+        "endYear": 1918
+      },
+      {
+        "id": "triple_alliance_prewar",
+        "startYear": 1882,
+        "endYear": 1914
+      }
+    ],
+    "traits": [
+      {
+        "id": "industrialPower",
+        "label": "工業大国",
+        "startYear": 1871,
+        "endYear": 1918
+      },
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1898,
+        "endYear": 1918
+      }
+    ]
+  },
+  {
+    "id": "nazi_germany",
+    "name": "ドイツ国（ナチ政権期）",
+    "region": "中央ヨーロッパ",
+    "period": "1933〜1945年",
+    "startYear": 1933,
+    "endYear": 1945,
+    "office": "ベルリン",
+    "icon": "鷲",
+    "factions": [
+      {
+        "id": "ww2_axis",
+        "startYear": 1939,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "industrialPower",
+        "label": "工業大国",
+        "startYear": 1933,
+        "endYear": 1945
+      },
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1939,
+        "endYear": 1945
+      }
+    ]
+  },
+  {
+    "id": "west_germany",
+    "name": "ドイツ連邦共和国（西ドイツ）",
+    "region": "中央ヨーロッパ",
+    "period": "1949〜1990年（統一まで）",
+    "startYear": 1949,
+    "endYear": 1990,
+    "office": "ボン",
+    "icon": "鷲",
+    "factions": [
+      {
+        "id": "western_bloc",
+        "startYear": 1955,
+        "endYear": 1990
+      }
+    ],
+    "traits": [
+      {
+        "id": "industrialPower",
+        "label": "工業大国",
+        "startYear": 1949,
+        "endYear": 1990
+      }
+    ]
+  },
+  {
+    "id": "east_germany",
+    "name": "ドイツ民主共和国（東ドイツ）",
+    "region": "中央ヨーロッパ",
+    "period": "1949〜1990年",
+    "startYear": 1949,
+    "endYear": 1990,
+    "office": "東ベルリン",
+    "icon": "GDR",
+    "factions": [
+      {
+        "id": "eastern_bloc",
+        "startYear": 1949,
+        "endYear": 1990
+      },
+      {
+        "id": "warsaw_pact",
+        "startYear": 1956,
+        "endYear": 1990
+      }
+    ],
+    "traits": [
+      {
+        "id": "industrialPower",
+        "label": "工業国",
+        "startYear": 1949,
+        "endYear": 1990
+      }
+    ]
+  },
+  {
+    "id": "austria_hungary",
+    "name": "オーストリア＝ハンガリー帝国",
+    "region": "中央・東ヨーロッパ",
+    "period": "1867〜1918年",
+    "startYear": 1867,
+    "endYear": 1918,
+    "office": "ウィーン／ブダペスト",
+    "icon": "双頭鷲",
+    "factions": [
+      {
+        "id": "ww1_central",
+        "startYear": 1914,
+        "endYear": 1918
+      },
+      {
+        "id": "triple_alliance_prewar",
+        "startYear": 1882,
+        "endYear": 1914
+      }
+    ],
+    "traits": [
+      {
+        "id": "multiethnicEmpire",
+        "label": "多民族帝国",
+        "startYear": 1867,
+        "endYear": 1918
+      }
+    ]
+  },
+  {
+    "id": "russian_empire",
+    "name": "ロシア帝国",
+    "region": "東ヨーロッパ・北アジア",
+    "period": "1721〜1917年",
+    "startYear": 1721,
+    "endYear": 1917,
+    "office": "サンクトペテルブルク",
+    "icon": "双頭鷲",
+    "factions": [
+      {
+        "id": "ww1_triple_entente",
+        "startYear": 1907,
+        "endYear": 1914
+      },
+      {
+        "id": "ww1_entente",
+        "startYear": 1914,
+        "endYear": 1917
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "大陸帝国",
+        "startYear": 1721,
+        "endYear": 1917
+      }
+    ]
+  },
+  {
+    "id": "ussr",
+    "name": "ソビエト社会主義共和国連邦",
+    "region": "東ヨーロッパ・北アジア",
+    "period": "1922〜1991年",
+    "startYear": 1922,
+    "endYear": 1991,
+    "office": "モスクワ",
+    "icon": "★",
+    "factions": [
+      {
+        "id": "ww2_allies",
+        "startYear": 1941,
+        "endYear": 1945
+      },
+      {
+        "id": "eastern_bloc",
+        "startYear": 1945,
+        "endYear": 1991
+      },
+      {
+        "id": "warsaw_pact",
+        "startYear": 1955,
+        "endYear": 1991
+      }
+    ],
+    "traits": [
+      {
+        "id": "industrialPower",
+        "label": "工業大国",
+        "startYear": 1922,
+        "endYear": 1991
+      }
+    ]
+  },
+  {
+    "id": "ottoman_empire",
+    "name": "オスマン帝国",
+    "region": "西アジア・北アフリカ・東南ヨーロッパ",
+    "period": "伝統的には1299年成立とされ、1922年にスルタン制廃止",
+    "startYear": 1299,
+    "endYear": 1922,
+    "office": "イスタンブル",
+    "icon": "☾",
+    "factions": [
+      {
+        "id": "ww1_central",
+        "startYear": 1914,
+        "endYear": 1918
+      }
+    ],
+    "traits": [
+      {
+        "id": "multiethnicEmpire",
+        "label": "多民族帝国",
+        "startYear": 1299,
+        "endYear": 1922
+      },
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1453,
+        "endYear": 1918
+      }
+    ]
+  },
+  {
+    "id": "spanish_empire",
+    "name": "スペイン帝国（海外帝国期）",
+    "region": "ヨーロッパ・アメリカ・太平洋",
+    "period": "15世紀末に海外進出を拡大。1898年の米西戦争で主要な海外領土を喪失",
+    "startYear": 1492,
+    "endYear": 1898,
+    "office": "マドリード",
+    "icon": "♜",
+    "factions": [
+      {
+        "id": "iberian_maritime",
+        "startYear": 1492,
+        "endYear": 1700
+      }
+    ],
+    "traits": [
+      {
+        "id": "colonialEmpire",
+        "label": "植民地帝国",
+        "startYear": 1492,
+        "endYear": 1898
+      },
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1492,
+        "endYear": 1898
+      }
+    ]
+  },
+  {
+    "id": "spain_restoration",
+    "name": "スペイン王国（王政復古期）",
+    "region": "南西ヨーロッパ",
+    "period": "1874〜1931年",
+    "startYear": 1874,
+    "endYear": 1931,
+    "office": "マドリード",
+    "icon": "♜",
+    "factions": [
+      {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1918
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1874,
+        "endYear": 1931
+      }
+    ]
+  },
+  {
+    "id": "franco_spain",
+    "name": "スペイン（フランコ体制）",
+    "region": "南西ヨーロッパ",
+    "period": "1939〜1975年",
+    "startYear": 1939,
+    "endYear": 1975,
+    "office": "マドリード",
+    "icon": "♜",
+    "factions": [
+      {
+        "id": "ww2_neutral",
+        "startYear": 1939,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1939,
+        "endYear": 1975
+      }
+    ]
+  },
+  {
+    "id": "portugal_kingdom",
+    "name": "ポルトガル王国（海外帝国期）",
+    "region": "ヨーロッパ・アフリカ・アジア・南米",
+    "period": "1415年以降に海外進出。王政は1910年に終焉、植民地帝国は20世紀後半に解体",
+    "startYear": 1415,
+    "endYear": 1910,
+    "office": "リスボン",
+    "icon": "十字",
+    "factions": [
+      {
+        "id": "iberian_maritime",
+        "startYear": 1415,
+        "endYear": 1700
+      }
+    ],
+    "traits": [
+      {
+        "id": "colonialEmpire",
+        "label": "植民地帝国",
+        "startYear": 1415,
+        "endYear": 1910
+      },
+      {
+        "id": "navalPower",
+        "label": "海運・海軍力",
+        "startYear": 1415,
+        "endYear": 1910
+      }
+    ]
+  },
+  {
+    "id": "portugal_first_republic",
+    "name": "ポルトガル第一共和政",
+    "region": "南西ヨーロッパ",
+    "period": "1910〜1926年",
+    "startYear": 1910,
+    "endYear": 1926,
+    "office": "リスボン",
+    "icon": "共和",
+    "factions": [
+      {
+        "id": "ww1_entente",
+        "startYear": 1916,
+        "endYear": 1918
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "海軍力",
+        "startYear": 1910,
+        "endYear": 1926
+      }
+    ]
+  },
+  {
+    "id": "portugal_estado_novo",
+    "name": "ポルトガル（エスタド・ノヴォ期）",
+    "region": "南西ヨーロッパ・海外領土",
+    "period": "1933〜1974年",
+    "startYear": 1933,
+    "endYear": 1974,
+    "office": "リスボン",
+    "icon": "十字",
+    "factions": [
+      {
+        "id": "ww2_neutral",
+        "startYear": 1939,
+        "endYear": 1945
+      },
+      {
+        "id": "western_bloc",
+        "startYear": 1949,
+        "endYear": 1974
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "海運・海軍力",
+        "startYear": 1933,
+        "endYear": 1974
+      },
+      {
+        "id": "colonialEmpire",
+        "label": "植民地帝国",
+        "startYear": 1933,
+        "endYear": 1974
+      }
+    ]
+  },
+  {
+    "id": "netherlands_republic",
+    "name": "ネーデルラント連邦共和国",
+    "region": "西ヨーロッパ",
+    "period": "1581〜1795年",
+    "startYear": 1581,
+    "endYear": 1795,
+    "office": "アムステルダム／ハーグ",
+    "icon": "獅子",
+    "factions": [],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "海運・海軍大国",
+        "startYear": 1581,
+        "endYear": 1795
+      },
+      {
+        "id": "colonialEmpire",
+        "label": "植民地帝国",
+        "startYear": 1600,
+        "endYear": 1795
+      }
+    ]
+  },
+  {
+    "id": "netherlands",
+    "name": "オランダ王国",
+    "region": "西ヨーロッパ・海外",
+    "period": "1815年成立（1940〜45年は本土が占領され、政府はロンドンへ移転）",
+    "startYear": 1815,
+    "endYear": 2026,
+    "office": "アムステルダム／ハーグ",
+    "icon": "獅子",
+    "factions": [
+      {
+        "id": "ww2_neutral",
+        "startYear": 1939,
+        "endYear": 1940
+      },
+      {
+        "id": "ww2_allies",
+        "startYear": 1940,
+        "endYear": 1945
+      },
+      {
+        "id": "western_bloc",
+        "startYear": 1949,
+        "endYear": 1991
+      },
+      {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1918
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "海運・海軍力",
+        "startYear": 1815,
+        "endYear": 2026
+      },
+      {
+        "id": "colonialEmpire",
+        "label": "植民地帝国",
+        "startYear": 1815,
+        "endYear": 1975
+      }
+    ]
+  },
+  {
+    "id": "usa",
+    "name": "アメリカ合衆国",
+    "region": "北アメリカ",
+    "period": "1776年〜",
+    "startYear": 1776,
+    "endYear": 2026,
+    "office": "ワシントン",
+    "icon": "★",
+    "factions": [
+      {
+        "id": "ww1_entente",
+        "startYear": 1917,
+        "endYear": 1918
+      },
+      {
+        "id": "ww2_allies",
+        "startYear": 1941,
+        "endYear": 1945
+      },
+      {
+        "id": "western_bloc",
+        "startYear": 1949,
+        "endYear": 1991
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "海軍大国",
+        "startYear": 1898,
+        "endYear": 2026
+      },
+      {
+        "id": "industrialPower",
+        "label": "工業大国",
+        "startYear": 1870,
+        "endYear": 2026
+      }
+    ]
+  },
+  {
+    "id": "edo_japan",
+    "name": "江戸幕府",
+    "region": "東アジア",
+    "period": "1603〜1868年",
+    "startYear": 1603,
+    "endYear": 1868,
+    "office": "江戸",
+    "icon": "葵",
+    "factions": [],
+    "traits": [
+      {
+        "id": "islandState",
+        "label": "島国",
+        "startYear": 1603,
+        "endYear": 1868
+      }
+    ]
+  },
+  {
+    "id": "empire_japan",
+    "name": "大日本帝国",
+    "region": "東アジア・太平洋",
+    "period": "1889年に大日本帝国憲法公布（近代国家形成は1868年の明治維新から）。1947年に新憲法施行",
+    "startYear": 1889,
+    "endYear": 1947,
+    "office": "東京",
+    "icon": "菊",
+    "factions": [
+      {
+        "id": "ww1_entente",
+        "startYear": 1914,
+        "endYear": 1918
+      },
+      {
+        "id": "ww2_axis",
+        "startYear": 1940,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "islandState",
+        "label": "島国",
+        "startYear": 1889,
+        "endYear": 1947
+      },
+      {
+        "id": "navalPower",
+        "label": "海軍大国",
+        "startYear": 1890,
+        "endYear": 1945
+      }
+    ]
+  },
+  {
+    "id": "ming",
+    "name": "明",
+    "region": "東アジア",
+    "period": "1368〜1644年",
+    "startYear": 1368,
+    "endYear": 1644,
+    "office": "北京（時期により南京）",
+    "icon": "明",
+    "factions": [],
+    "traits": [
+      {
+        "id": "agrarianEmpire",
+        "label": "農業帝国",
+        "startYear": 1368,
+        "endYear": 1644
+      }
+    ]
+  },
+  {
+    "id": "qing",
+    "name": "清",
+    "region": "東アジア・内陸アジア",
+    "period": "1636年に国号制定、1644年以降に中国支配を拡大。1912年退位",
+    "startYear": 1636,
+    "endYear": 1912,
+    "office": "北京",
+    "icon": "清",
+    "factions": [],
+    "traits": [
+      {
+        "id": "multiethnicEmpire",
+        "label": "多民族帝国",
+        "startYear": 1636,
+        "endYear": 1912
+      },
+      {
+        "id": "continentalPower",
+        "label": "内陸アジアの大陸勢力",
+        "startYear": 1636,
+        "endYear": 1912
+      }
+    ]
+  },
+  {
+    "id": "mughal",
+    "name": "ムガル帝国",
+    "region": "南アジア",
+    "period": "1526年成立。1857年の反乱後、1858年に廃絶",
+    "startYear": 1526,
+    "endYear": 1858,
+    "office": "デリー／アーグラ",
+    "icon": "✺",
+    "factions": [],
+    "traits": [
+      {
+        "id": "multiethnicEmpire",
+        "label": "多民族帝国",
+        "startYear": 1526,
+        "endYear": 1858
+      }
+    ]
+  },
+  {
+    "id": "safavid",
+    "name": "サファヴィー朝",
+    "region": "西アジア・イラン",
+    "period": "1501〜1736年",
+    "startYear": 1501,
+    "endYear": 1736,
+    "office": "イスファハーン",
+    "icon": "✺",
+    "factions": [],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "イラン高原の大陸勢力",
+        "startYear": 1501,
+        "endYear": 1736
+      }
+    ]
+  },
+  {
+    "id": "poland_second_republic",
+    "name": "ポーランド第二共和国（亡命政府を含む）",
+    "region": "東ヨーロッパ",
+    "period": "1918〜1939年（亡命政府は1945年まで連合国側で活動）",
+    "startYear": 1918,
+    "endYear": 1945,
+    "office": "ワルシャワ／ロンドン（亡命政府）",
+    "icon": "鷲",
+    "factions": [
+      {
+        "id": "ww2_allies",
+        "startYear": 1939,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "東欧の大陸国家",
+        "startYear": 1918,
+        "endYear": 1939
+      }
+    ]
+  },
+  {
+    "id": "poland_people_republic",
+    "name": "ポーランド人民共和国",
+    "region": "東ヨーロッパ",
+    "period": "1944/45〜1989年",
+    "startYear": 1944,
+    "endYear": 1989,
+    "office": "ワルシャワ",
+    "icon": "鷲",
+    "factions": [
+      {
+        "id": "eastern_bloc",
+        "startYear": 1945,
+        "endYear": 1989
+      },
+      {
+        "id": "warsaw_pact",
+        "startYear": 1955,
+        "endYear": 1989
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "東欧の大陸国家",
+        "startYear": 1945,
+        "endYear": 1989
+      }
+    ]
+  },
+  {
+    "id": "italy_kingdom",
+    "name": "イタリア王国",
+    "region": "南ヨーロッパ",
+    "period": "1861〜1946年",
+    "startYear": 1861,
+    "endYear": 1946,
+    "office": "ローマ",
+    "icon": "王冠",
+    "factions": [
+      {
+        "id": "ww1_entente",
+        "startYear": 1915,
+        "endYear": 1918
+      },
+      {
+        "id": "ww2_axis",
+        "startYear": 1940,
+        "endYear": 1943
+      },
+      {
+        "id": "ww2_allies",
+        "startYear": 1943,
+        "endYear": 1945
+      },
+      {
+        "id": "triple_alliance_prewar",
+        "startYear": 1882,
+        "endYear": 1914
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "地中海海軍力",
+        "startYear": 1861,
+        "endYear": 1946
+      }
+    ]
+  },
+  {
+    "id": "italy_republic",
+    "name": "イタリア共和国",
+    "region": "南ヨーロッパ",
+    "period": "1946年〜",
+    "startYear": 1946,
+    "endYear": 2026,
+    "office": "ローマ",
+    "icon": "★",
+    "factions": [
+      {
+        "id": "western_bloc",
+        "startYear": 1949,
+        "endYear": 1991
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "地中海海軍力",
+        "startYear": 1946,
+        "endYear": 2026
+      }
+    ]
+  },
+  {
+    "id": "bulgaria_kingdom",
+    "name": "ブルガリア王国",
+    "region": "バルカン半島",
+    "period": "1908〜1946年",
+    "startYear": 1908,
+    "endYear": 1946,
+    "office": "ソフィア",
+    "icon": "獅子",
+    "factions": [
+      {
+        "id": "ww1_central",
+        "startYear": 1915,
+        "endYear": 1918
+      },
+      {
+        "id": "ww2_axis",
+        "startYear": 1941,
+        "endYear": 1944
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "バルカンの大陸国家",
+        "startYear": 1908,
+        "endYear": 1946
+      }
+    ]
+  },
+  {
+    "id": "sweden",
+    "name": "スウェーデン王国",
+    "region": "北ヨーロッパ",
+    "period": "近世以来の王国。現在も存続",
+    "startYear": 1523,
+    "endYear": 2026,
+    "office": "ストックホルム",
+    "icon": "王冠",
+    "factions": [
+      {
+        "id": "ww2_neutral",
+        "startYear": 1939,
+        "endYear": 1945
+      },
+      {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1918
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "バルト海海軍力",
+        "startYear": 1523,
+        "endYear": 2026
+      }
+    ]
+  },
+  {
+    "id": "greece_kingdom",
+    "name": "ギリシャ王国",
+    "region": "南東ヨーロッパ",
+    "period": "1832〜1924年、1935〜1973年（断続）",
+    "startYear": 1832,
+    "endYear": 1973,
+    "office": "アテネ",
+    "icon": "柱",
+    "factions": [
+      {
+        "id": "ww1_entente",
+        "startYear": 1917,
+        "endYear": 1918
+      },
+      {
+        "id": "western_bloc",
+        "startYear": 1952,
+        "endYear": 1973
+      },
+      {
+        "id": "ww2_allies",
+        "startYear": 1940,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "エーゲ海・地中海の海運",
+        "startYear": 1832,
+        "endYear": 1973
+      }
+    ]
+  },
+  {
+    "id": "czechoslovakia_postwar",
+    "name": "チェコスロヴァキア（戦後国家）",
+    "region": "中欧",
+    "period": "1945〜1992年",
+    "startYear": 1945,
+    "endYear": 1992,
+    "office": "プラハ",
+    "icon": "ČS",
+    "factions": [
+      {
+        "id": "eastern_bloc",
+        "startYear": 1948,
+        "endYear": 1990
+      },
+      {
+        "id": "warsaw_pact",
+        "startYear": 1955,
+        "endYear": 1990
+      }
+    ],
+    "traits": [
+      {
+        "id": "industrialPower",
+        "label": "工業国",
+        "startYear": 1945,
+        "endYear": 1992
+      }
+    ]
+  },
+  {
+    "id": "han_dynasty",
+    "name": "漢（後漢）",
+    "region": "東アジア",
+    "period": "後漢25〜220年",
+    "startYear": 25,
+    "endYear": 220,
+    "office": "洛陽",
+    "icon": "漢",
+    "factions": [],
+    "traits": [
+      {
+        "id": "agrarianEmpire",
+        "label": "農業帝国",
+        "startYear": 25,
+        "endYear": 220
+      }
+    ]
+  },
+  {
+    "id": "czechoslovakia_first",
+    "name": "チェコスロヴァキア（第一共和国）",
+    "region": "中欧",
+    "period": "1918〜1938年",
+    "startYear": 1918,
+    "endYear": 1938,
+    "office": "プラハ",
+    "icon": "ČS",
+    "factions": [],
+    "traits": [
+      {
+        "id": "industrialPower",
+        "label": "工業国",
+        "startYear": 1918,
+        "endYear": 1938
+      }
+    ]
+  },
+  {
+    "id": "republic_of_china",
+    "name": "中華民国（国民政府期）",
+    "region": "東アジア",
+    "period": "1912〜1949年（大陸政府は1949年に台湾へ移転）",
+    "startYear": 1912,
+    "endYear": 1949,
+    "office": "南京／重慶",
+    "icon": "中華",
+    "factions": [
+      {
+        "id": "ww2_allies",
+        "startYear": 1937,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "agrarianEmpire",
+        "label": "大陸国家",
+        "startYear": 1912,
+        "endYear": 1949
+      }
+    ]
+  },
+  {
+    "id": "prc",
+    "name": "中華人民共和国",
+    "region": "東アジア",
+    "period": "1949年〜",
+    "startYear": 1949,
+    "endYear": 2026,
+    "office": "北京",
+    "icon": "★",
+    "factions": [],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "大陸国家",
+        "startYear": 1949,
+        "endYear": 2026
+      }
+    ]
+  },
+  {
+    "id": "romania_kingdom",
+    "name": "ルーマニア王国",
+    "region": "東ヨーロッパ",
+    "period": "1881〜1947年",
+    "startYear": 1881,
+    "endYear": 1947,
+    "office": "ブカレスト",
+    "icon": "王冠",
+    "factions": [
+      {
+        "id": "ww2_axis",
+        "startYear": 1940,
+        "endYear": 1944
+      },
+      {
+        "id": "ww2_allies",
+        "startYear": 1944,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "東欧の大陸国家",
+        "startYear": 1881,
+        "endYear": 1947
+      }
+    ]
+  },
+  {
+    "id": "hungary_kingdom",
+    "name": "ハンガリー王国（戦間期・第二次大戦期）",
+    "region": "中央ヨーロッパ",
+    "period": "1920〜1946年",
+    "startYear": 1920,
+    "endYear": 1946,
+    "office": "ブダペスト",
+    "icon": "王冠",
+    "factions": [
+      {
+        "id": "ww2_axis",
+        "startYear": 1940,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "中欧の大陸国家",
+        "startYear": 1920,
+        "endYear": 1946
+      }
+    ]
+  },
+  {
+    "id": "bulgaria_people_republic",
+    "name": "ブルガリア人民共和国",
+    "region": "バルカン半島",
+    "period": "1946〜1990年",
+    "startYear": 1946,
+    "endYear": 1990,
+    "office": "ソフィア",
+    "icon": "★",
+    "factions": [
+      {
+        "id": "eastern_bloc",
+        "startYear": 1946,
+        "endYear": 1990
+      },
+      {
+        "id": "warsaw_pact",
+        "startYear": 1955,
+        "endYear": 1990
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "バルカンの大陸国家",
+        "startYear": 1946,
+        "endYear": 1990
+      }
+    ]
+  },
+  {
+    "id": "hungary_people_republic",
+    "name": "ハンガリー人民共和国",
+    "region": "中央ヨーロッパ",
+    "period": "1949〜1989年",
+    "startYear": 1949,
+    "endYear": 1989,
+    "office": "ブダペスト",
+    "icon": "★",
+    "factions": [
+      {
+        "id": "eastern_bloc",
+        "startYear": 1949,
+        "endYear": 1989
+      },
+      {
+        "id": "warsaw_pact",
+        "startYear": 1955,
+        "endYear": 1989
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "中欧の大陸国家",
+        "startYear": 1949,
+        "endYear": 1989
+      }
+    ]
+  },
+  {
+    "id": "romania_people_republic",
+    "name": "ルーマニア人民共和国",
+    "region": "東ヨーロッパ",
+    "period": "1947〜1965年（1965年にルーマニア社会主義共和国へ改称）",
+    "startYear": 1947,
+    "endYear": 1965,
+    "office": "ブカレスト",
+    "icon": "★",
+    "factions": [
+      {
+        "id": "eastern_bloc",
+        "startYear": 1947,
+        "endYear": 1965
+      },
+      {
+        "id": "warsaw_pact",
+        "startYear": 1955,
+        "endYear": 1965
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "東欧の大陸国家",
+        "startYear": 1947,
+        "endYear": 1989
+      }
+    ]
+  },
+  {
+    "id": "western_roman_empire",
+    "name": "西ローマ帝国",
+    "region": "西ヨーロッパ・地中海",
+    "period": "395〜476年（西方の皇帝権の終焉を目安）",
+    "startYear": 395,
+    "endYear": 476,
+    "office": "ラヴェンナ（時期によりローマ）",
+    "icon": "🏛",
+    "factions": [
+      {
+        "id": "ancient_med",
+        "startYear": 395,
+        "endYear": 476
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "地中海海軍力",
+        "startYear": 395,
+        "endYear": 476
+      }
+    ]
+  },
+  {
+    "id": "slovak_republic_ww2",
+    "name": "スロバキア共和国（戦時期）",
+    "region": "中欧",
+    "period": "1939〜1945年",
+    "startYear": 1939,
+    "endYear": 1945,
+    "office": "ブラチスラヴァ",
+    "icon": "双十字",
+    "factions": [
+      {
+        "id": "ww2_axis",
+        "startYear": 1940,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "中欧の大陸国家",
+        "startYear": 1939,
+        "endYear": 1945
+      }
+    ]
+  },
+  {
+    "id": "croatia_independent_state",
+    "name": "クロアチア独立国（戦時期）",
+    "region": "バルカン半島",
+    "period": "1941〜1945年（枢軸国の支援下に成立）",
+    "startYear": 1941,
+    "endYear": 1945,
+    "office": "ザグレブ",
+    "icon": "盾",
+    "factions": [
+      {
+        "id": "ww2_axis",
+        "startYear": 1941,
+        "endYear": 1945
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "バルカンの大陸勢力",
+        "startYear": 1941,
+        "endYear": 1945
+      }
+    ]
+  }
+]

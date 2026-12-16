@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#20251f" />
+    <meta name="description" content="歴史上の通達と旅券を照合する、世界史風の入国審査ブラウザゲーム。" />
+    <title>Nations, Please — 世界史入国審査</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">Nations, Please<small>HISTORICAL IMMIGRATION BUREAU / 史料局</small></div>
+      <div class="stats">
+        <span class="stat">DAY <b id="dayStat">1</b></span>
+        <span class="stat">資金 <b id="money">¤ 0</b></span>
+        <span class="stat">警告 <b id="warnings">0 / 3</b></span>
+        <button id="muteBtn" aria-label="サウンド切替">♪ ON</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="notice" aria-labelledby="noticeHeading">
+        <h2 id="noticeHeading">▣ 本日の入国通達 <span class="day" id="dayLabel">DAY 1</span></h2>
+        <p id="ruleIntro">本日の審査条件を確認してください。</p>
+        <ul class="rule-list" id="ruleList"></ul>
+        <div class="muted" id="dayProgress">本日の審査 0 / 5</div>
+      </section>
+
+      <div class="layout">
+        <section class="panel inspection-panel">
+          <h3>▤ 提出書類 — TRAVEL DOCUMENT</h3>
+          <div class="passport" id="passport">
+            <div class="pass-head"><strong>旅券 / PASSPORT</strong><div class="seal">史料局<br />ARCHIVE</div></div>
+            <div class="portrait" id="portrait">♟</div>
+            <div class="fields">
+              <div class="field wide"><label>氏名 / NAME</label><strong id="pName">—</strong></div>
+              <div class="field wide"><label>出身国・勢力 / POLITY</label><strong id="pCountry">—</strong></div>
+              <div class="field"><label>生年 / YEAR OF BIRTH</label><strong id="pBirth">—</strong></div>
+              <div class="field"><label>旅券番号 / DOCUMENT NO.</label><strong id="pNumber">—</strong></div>
+              <div class="field"><label>発行日 / DATE OF ISSUE</label><strong id="pIssue">—</strong></div>
+              <div class="field"><label>有効期限 / EXPIRY DATE</label><strong id="pExpiry">—</strong></div>
+              <div class="field"><label>審査日 / DATE OF INSPECTION</label><strong id="pInspection">—</strong></div>
+              <div class="field"><label>発行地 / ISSUING OFFICE</label><strong id="pOffice">—</strong></div>
+              <div class="field wide"><label>入国目的 / PURPOSE</label><strong id="pPurpose">—</strong></div>
+            </div>
+            <div class="pass-foot"><span>HISTORIA · NON MODERNA</span><span>審査印欄 ———</span></div>
+            <div class="stamp" id="stamp">APPROVED</div>
+          </div>
+          <div class="actions">
+            <button class="action approve" id="approve">✓ 許可 / APPROVE</button>
+            <button class="action deny" id="deny">✕ 拒否 / DENY</button>
+          </div>
+          <div class="result" id="result" aria-live="polite">旅券と本日の通達を照合し、判定してください。</div>
+          <div class="controls"><span class="muted" id="queueInfo">勤務開始を待っています。</span><button id="nextBtn" disabled>次の旅人 →</button></div>
+        </section>
+
+        <aside class="side">
+          <section class="panel">
+            <h3>▣ 審査官メモ</h3>
+            <p class="muted">歴史上の勢力区分は、各通達に明記された基準年の所属・状況に基づいて判定します。同じ国名でも時代や政体により扱いが異なります。</p>
+            <div class="tools">
+              <button id="archiveBtn">世界史資料室</button>
+              <button id="hintBtn">資料モード：ON</button>
+              <button id="soundTest">試聴 ♪</button>
+            </div>
+          </section>
+          <section class="panel"><h3>▤ 勤務記録</h3><div id="log" class="muted">勤務開始前。</div></section>
+          <section class="panel">
+            <h3>▤ 本日の報酬</h3>
+            <p class="muted">正しい判定：+¤10 / +100点<br />誤った判定：−¤15 / 警告 +1<br />1日5人を審査すると翌日へ進みます。警告3回で勤務終了。</p>
+            <div class="muted">累計スコア：<b id="score">0</b></div>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <div class="modal" id="archiveModal" role="dialog" aria-modal="true" aria-label="世界史資料室" aria-hidden="true">
+      <div class="modal-card">
+        <div class="modal-heading"><h2>▤ 世界史資料室 — HISTORICAL ARCHIVE</h2><button id="closeArchive">閉じる ×</button></div>
+        <div id="archiveContent"></div>
+      </div>
+    </div>
+
+    <div class="day-modal" id="dayModal" role="dialog" aria-modal="true" aria-labelledby="dayNoticeTitle" aria-describedby="dayNoticeIntro" aria-hidden="true">
+      <div class="day-card">
+        <div class="day-kicker">HISTORICAL IMMIGRATION BUREAU</div>
+        <div class="day-change">▣ 入国通達・更新</div>
+        <h2 id="dayNoticeTitle">DAY 2</h2>
+        <h3 id="dayNoticeRule">本日の通達</h3>
+        <p id="dayNoticeIntro"></p>
+        <div class="day-condition-title">審査条件</div>
+        <ul id="dayNoticeList"></ul>
+        <button id="dayNoticeClose">通達を確認して勤務開始</button>
+      </div>
+    </div>
+
+    <div class="overlay" id="overlay">
+      <div class="startbox" id="startbox">
+        <h1>NATIONS PLEASE</h1>
+        <div class="start-subtitle">世界史入国審査局</div>
+        <p>あなたは歴史上の国境検問所に勤務する審査官です。日替わりの歴史通達に従い、旅人の旅券を審査してください。<br />本作は学習用の架空ゲームであり、現代の国際制度・政治情勢は扱いません。</p>
+        <p>1日5人／誤審3回でゲームオーバー。全10日間の勤務を完了するとキャンペーン終了です。資料室はいつでも閲覧できます。</p>
+        <button id="startBtn">勤務を開始する</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
