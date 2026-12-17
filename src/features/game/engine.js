@@ -43,7 +43,7 @@ export function describeCondition(condition) {
     return `${condition.label}${condition.allow ? 'に属すること' : 'に属さないこと'}`;
   }
   if (condition.kind === 'traitAny') {
-    return `歴史的属性に「${condition.values.map((value) => TRAIT_LABELS[value] ?? value).join('」または「')}」を持つこと`;
+    return `歴史的特徴に「${condition.values.map((value) => TRAIT_LABELS[value] ?? value).join('」または「')}」を持つこと`;
   }
   return '通達に記載された条件を満たすこと';
 }

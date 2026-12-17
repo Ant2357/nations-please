@@ -352,7 +352,7 @@
       },
       {
         "id": "warsaw_pact",
-        "startYear": 1956,
+        "startYear": 1955,
         "endYear": 1990
       }
     ],
@@ -470,6 +470,11 @@
     "office": "イスタンブル",
     "icon": "☾",
     "factions": [
+      {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1914
+      },
       {
         "id": "ww1_central",
         "startYear": 1914,
@@ -614,6 +619,11 @@
     "icon": "共和",
     "factions": [
       {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1916
+      },
+      {
         "id": "ww1_entente",
         "startYear": 1916,
         "endYear": 1918
@@ -746,9 +756,19 @@
     "icon": "★",
     "factions": [
       {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1917
+      },
+      {
         "id": "ww1_entente",
         "startYear": 1917,
         "endYear": 1918
+      },
+      {
+        "id": "ww2_neutral",
+        "startYear": 1939,
+        "endYear": 1941
       },
       {
         "id": "ww2_allies",
@@ -979,6 +999,16 @@
     "icon": "王冠",
     "factions": [
       {
+        "id": "triple_alliance_prewar",
+        "startYear": 1882,
+        "endYear": 1914
+      },
+      {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1915
+      },
+      {
         "id": "ww1_entente",
         "startYear": 1915,
         "endYear": 1918
@@ -992,11 +1022,6 @@
         "id": "ww2_allies",
         "startYear": 1943,
         "endYear": 1945
-      },
-      {
-        "id": "triple_alliance_prewar",
-        "startYear": 1882,
-        "endYear": 1914
       }
     ],
     "traits": [
@@ -1044,14 +1069,29 @@
     "icon": "獅子",
     "factions": [
       {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1915
+      },
+      {
         "id": "ww1_central",
         "startYear": 1915,
         "endYear": 1918
       },
       {
+        "id": "ww2_neutral",
+        "startYear": 1939,
+        "endYear": 1941
+      },
+      {
         "id": "ww2_axis",
         "startYear": 1941,
         "endYear": 1944
+      },
+      {
+        "id": "ww2_allies",
+        "startYear": 1944,
+        "endYear": 1945
       }
     ],
     "traits": [
@@ -1095,28 +1135,23 @@
   },
   {
     "id": "greece_kingdom",
-    "name": "ギリシャ王国",
+    "name": "ギリシャ王国（1832〜1924年）",
     "region": "南東ヨーロッパ",
-    "period": "1832〜1924年、1935〜1973年（断続）",
+    "period": "1832〜1924年（第一次王政期）",
     "startYear": 1832,
-    "endYear": 1973,
+    "endYear": 1924,
     "office": "アテネ",
     "icon": "柱",
     "factions": [
       {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1916
+      },
+      {
         "id": "ww1_entente",
         "startYear": 1917,
         "endYear": 1918
-      },
-      {
-        "id": "western_bloc",
-        "startYear": 1952,
-        "endYear": 1973
-      },
-      {
-        "id": "ww2_allies",
-        "startYear": 1940,
-        "endYear": 1945
       }
     ],
     "traits": [
@@ -1124,6 +1159,60 @@
         "id": "navalPower",
         "label": "エーゲ海・地中海の海運",
         "startYear": 1832,
+        "endYear": 1924
+      }
+    ]
+  },
+  {
+    "id": "greece_second_republic",
+    "name": "ギリシャ第二共和政",
+    "region": "南東ヨーロッパ",
+    "period": "1924〜1935年",
+    "startYear": 1924,
+    "endYear": 1935,
+    "office": "アテネ",
+    "icon": "共和",
+    "factions": [],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "エーゲ海・地中海の海運",
+        "startYear": 1924,
+        "endYear": 1935
+      }
+    ]
+  },
+  {
+    "id": "greece_kingdom_restored",
+    "name": "ギリシャ王国（王政復古期）",
+    "region": "南東ヨーロッパ",
+    "period": "1935〜1973年",
+    "startYear": 1935,
+    "endYear": 1973,
+    "office": "アテネ",
+    "icon": "柱",
+    "factions": [
+      {
+        "id": "ww2_neutral",
+        "startYear": 1939,
+        "endYear": 1940
+      },
+      {
+        "id": "ww2_allies",
+        "startYear": 1940,
+        "endYear": 1945
+      },
+      {
+        "id": "western_bloc",
+        "startYear": 1952,
+        "endYear": 1973
+      }
+    ],
+    "traits": [
+      {
+        "id": "navalPower",
+        "label": "エーゲ海・地中海の海運",
+        "startYear": 1935,
         "endYear": 1973
       }
     ]
@@ -1207,6 +1296,16 @@
     "icon": "中華",
     "factions": [
       {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1917
+      },
+      {
+        "id": "ww1_entente",
+        "startYear": 1917,
+        "endYear": 1918
+      },
+      {
         "id": "ww2_allies",
         "startYear": 1937,
         "endYear": 1945
@@ -1250,6 +1349,21 @@
     "office": "ブカレスト",
     "icon": "王冠",
     "factions": [
+      {
+        "id": "ww1_neutral",
+        "startYear": 1914,
+        "endYear": 1916
+      },
+      {
+        "id": "ww1_entente",
+        "startYear": 1916,
+        "endYear": 1918
+      },
+      {
+        "id": "ww2_neutral",
+        "startYear": 1939,
+        "endYear": 1940
+      },
       {
         "id": "ww2_axis",
         "startYear": 1940,
@@ -1381,6 +1495,36 @@
         "id": "continentalPower",
         "label": "東欧の大陸国家",
         "startYear": 1947,
+        "endYear": 1965
+      }
+    ]
+  },
+  {
+    "id": "romania_socialist_republic",
+    "name": "ルーマニア社会主義共和国",
+    "region": "東ヨーロッパ",
+    "period": "1965〜1989年",
+    "startYear": 1965,
+    "endYear": 1989,
+    "office": "ブカレスト",
+    "icon": "★",
+    "factions": [
+      {
+        "id": "eastern_bloc",
+        "startYear": 1965,
+        "endYear": 1989
+      },
+      {
+        "id": "warsaw_pact",
+        "startYear": 1965,
+        "endYear": 1989
+      }
+    ],
+    "traits": [
+      {
+        "id": "continentalPower",
+        "label": "東欧の大陸国家",
+        "startYear": 1965,
         "endYear": 1989
       }
     ]
@@ -1422,7 +1566,7 @@
     "factions": [
       {
         "id": "ww2_axis",
-        "startYear": 1940,
+        "startYear": 1939,
         "endYear": 1945
       }
     ],
