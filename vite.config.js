@@ -1,6 +1,8 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: './',
-  server: { host: '0.0.0.0' },
+  base: '/nations-please/',
+  build: {
+    outDir: "docs",
+  }
 });
