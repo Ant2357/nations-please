@@ -2,6 +2,9 @@
 
 歴史上の勢力・同盟と旅券を照合する、世界史風の入国審査ブラウザゲームです。
 
+## ゲームの URL
+https://ant2357.github.io/nations-please/
+
 ## 起動方法
 
 ```bash
