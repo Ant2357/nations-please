@@ -12,7 +12,7 @@ npm install
 npm run dev
 ```
 
-表示されたローカル URL（通常は `http://localhost:5173/`）をブラウザで開きます。
+表示されたローカル URL（通常は `http://localhost:5173/nations-please/`）をブラウザで開きます。
 
 本番用ビルドと確認は次のとおりです。
 
